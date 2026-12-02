@@ -1,0 +1,85 @@
+# ---- C / C++ (MSVC, GCC, Clang) ----
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+*.idb
+*.exp
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.out
+*.pch
+*.gch
+*.d
+*.log
+*.tlog
+*.dSYM/
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- C# / .NET ----
+bin/
+obj/
+*.dll
+*.pdb
+*.nupkg
+.vs/
+*.user
+*.suo
+
+# ---- Java / Kotlin ----
+*.class
+*.jar
+*.war
+out/
+.gradle/
+.idea/
+
+# ---- Go ----
+*.test
+*.exe~
+go.work.sum
+
+# ---- Rust ----
+target/
+*.rlib
+*.rmeta
+
+# ---- PowerShell ----
+*.ps1xml.bak
+*.pssproj.user
+
+# ---- JavaScript / TypeScript ----
+node_modules/
+dist/
+*.tsbuildinfo
+
+# ---- Secrets (e.g. AoC session cookie) ----
+.env
+session.txt
+cookie.txt
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
